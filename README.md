@@ -1,6 +1,5 @@
 # stGLGAT
 
-[中文说明](README.zh-CN.md)
 
 stGLGAT identifies spatial domains from gene expression, spatial coordinates and tissue images. It refines each graph between two GATv2 layers by combining global multi-view information with local neighborhoods.
 
@@ -49,6 +48,5 @@ python run_stereo.py --n-clusters 7 --epochs 100 --device auto
 | [`clustering_errors.py`](stGLGAT-main/clustering_errors.py) | Defines the error for missing mclust assignments. |
 | [`DLPFC_tutorial.py`](stGLGAT-main/DLPFC_tutorial.py) | Shows the original DLPFC workflow for reference. |
 
-The original model files are in [`stGLGAT-main/`](stGLGAT-main/). The legacy DLPFC tutorial imports `calculate_adj` and uses an earlier training interface. The current experiment launcher is outside this folder.
 
-[Third-party acknowledgments](THIRD_PARTY_NOTICES.md)
+
