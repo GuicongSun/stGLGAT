@@ -1,0 +1,11 @@
+name: stglgat
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - r-base
+  - r-mclust
+  - rpy2>=3.5.16,<3.6
+  - pip:
+      - -r requirements.txt
